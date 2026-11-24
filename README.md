@@ -1,8 +1,8 @@
-# Tenoal — Estrategia e IA
+# Tenal — Estrategia e IA
 
-Sitio web en español de Tenoal, consultoría de soluciones de inteligencia artificial y software en Ciudad de México.
+Sitio web en español de Tenal, consultoría de soluciones de inteligencia artificial y software en Ciudad de México.
 
-Esta es una copia estática de la página de Tenoal. Incluye la imagen de Ciudad de México generada con IA, servicios, experiencia del equipo y datos de contacto.
+Esta es una copia estática de la página de Tenal. Incluye la imagen de Ciudad de México generada con IA, servicios, experiencia del equipo y datos de contacto.
 
 ## Publicación
 
@@ -17,9 +17,17 @@ La dirección prevista es <https://commonbannannas.github.io/tenoal-landing/>. E
 
 Una vez activado Pages, los cambios enviados a `main` se publican allí. Los cambios en la página original deben copiarse también a este repositorio.
 
+## Idiomas
+
+- Español: `index.html`
+- English: `en.html`
+
+Ambas páginas incluyen un selector ES / EN y contenido interactivo, borradores de correo y descargas en su idioma. El correo de contacto confirmado se conserva como `contacto@tenoal.com`.
+
 ## Archivos
 
-- `index.html`: contenido de la página.
+- `index.html`: página en español.
+- `en.html`: página en inglés.
 - `styles.css`: estilos adaptables a distintos tamaños de pantalla.
 - `app.js`: menú, ejemplos de aplicación y formulario.
 - `assets/`: imagen generada con IA e icono.
