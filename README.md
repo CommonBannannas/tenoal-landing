@@ -36,3 +36,12 @@ Ambas páginas incluyen un selector ES / EN y contenido interactivo, borradores 
 ## Contacto
 
 El formulario abre un borrador en la aplicación de correo del visitante dirigido a `contacto@tenoal.com`. El visitante debe enviar el correo. La página no dispone de un servidor de envío ni almacena solicitudes. El buzón debe existir con su proveedor de correo.
+
+## Recursos comerciales
+
+La sección Recursos / Resources ofrece dos PDFs en español, sin registro:
+
+- `resources/tenal-whitepaper-ia-mexico-2026.pdf`: panorama, retos, propuestas prácticas, autodiagnóstico, referencias y oferta de Tenal (10 páginas).
+- `resources/tenal-ficha-primer-contacto.pdf`: presentación breve de la oferta de servicios (1 página).
+
+Los porcentajes citan el informe de ASEM 2026 con su base de cálculo. Las recomendaciones y el ejemplo económico son elaboración de Tenal; los ejemplos no representan resultados de clientes.
